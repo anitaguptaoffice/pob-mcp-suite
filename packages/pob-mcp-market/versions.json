@@ -1,12 +1,12 @@
 {
   "plugin": "0.1.0+codex.20260720145127",
-  "image": "ghcr.io/anitaguptaoffice/pob-mcp-suite@sha256:bd17439229e9fa3d7a9954f2c3f2897e09db5215645b7ead6547e7e725ea6b5c",
-  "pobMcp": "a41b29eead40a794195d5cb20ce456e8021bf8e4",
-  "pathOfBuilding": "vendor-55021d3",
+  "image": "ghcr.io/anitaguptaoffice/pob-mcp-suite@sha256:b1e9da27a3c4350ccc2be2e2dd0f587aff594171dd83ff25536f27a02c250ea3",
+  "pobMcp": "ae1ce989c5d49ed686c50a9d7529965658bf7791",
+  "pathOfBuilding": "vendor-440bbac",
   "pobVersion": "2.69.1",
   "treeVersion": "3_30",
-  "imageDigest": "sha256:bd17439229e9fa3d7a9954f2c3f2897e09db5215645b7ead6547e7e725ea6b5c",
-  "pathOfBuildingCommit": "55021d35f0c4c60a34a5abc3408966fe219a4174",
-  "pathOfBuildingShortCommit": "55021d3",
-  "updatedAt": "2026-12-07T13:05:12Z"
+  "imageDigest": "sha256:b1e9da27a3c4350ccc2be2e2dd0f587aff594171dd83ff25536f27a02c250ea3",
+  "pathOfBuildingCommit": "440bbac6f362c08eaa53d3488f64f2a9e95ee645",
+  "pathOfBuildingShortCommit": "440bbac",
+  "updatedAt": "2026-12-21T10:37:32Z"
 }
